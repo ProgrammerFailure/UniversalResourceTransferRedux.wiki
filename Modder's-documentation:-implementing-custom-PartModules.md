@@ -2,7 +2,7 @@
 
 Any `PartModule` one would wish to implement using URT Redux must do the following things:
 
-* Implement `IURT_Transmitter` or `IURT_Receiver` as appropriate.
+* Implement `IURT_Transmitter` or `IURT_Receiver` as appropriate. This involves a `GetTransmitterInfo()`/`GetReceiverInfo()` function with a complicated output; see the documentation for the [built in modules](https://github.com/ProgrammerFailure/UniversalResourceTransferRedux/wiki/Modder's-documentation:-built-in-PartModules) for further explanation of what each one does.
 
 * Wait for `URT_Registry.Instance` to be set to an instance of `URT_Registry` before proceeding with initialization. This can be achieved as follows:
 
