@@ -44,4 +44,6 @@ In a many-to-many network, the global solver will naturally distribute power eve
   * When enabled, that transmitter is **exclusively reserved** for receivers on the active vessel.
   * The global solver will ignore this transmitter when calculating links for other vessels, ensuring your active mission always has first claim to the beam.
   * This is exceptionally useful for launch vehicles that are heavily dependent on beamed power.
+  * NOTICE: Currently, it's implemented as reserving the beam, not just first claim. This can have some suboptimal impacts and means the network is not always optimally efficient. I may improve this in a future version of the mod.
 * **Manual Transmitters:** In a future version of the mod, transmitters will be able to manually target a specific receiver and will be entirely exempt from the link optimization passes. This feature is currently in development.
+
