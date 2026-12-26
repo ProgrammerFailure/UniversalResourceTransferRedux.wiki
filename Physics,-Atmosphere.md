@@ -27,7 +27,3 @@ The physical length of the electromagnetic wave dictates *how* it interacts with
 ## The Math Behind the Loss
 
 Atmospheric attenuation is modeled using the **Beer-Lambert Law**, which dictates that intensity drops exponentially as it travels through a medium.
-
-To accurately calculate the slant-path integration of an exponential atmosphere (accounting for the curvature of the planet and the varying densities along a grazing beam), URT Redux utilizes the **Chapman Function**.
-
-*(For the comprehensive mathematical breakdown of how the Chapman function is applied to beam pathing, please refer to the detailed technical writeup in the repository. [Link here](https://github.com/ProgrammerFailure/UniversalResourceTransferRedux/blob/master/src/UniversalResourceTransferRedux.Core/TechnicalDetails.pdf))*
